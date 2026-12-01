@@ -1,0 +1,13 @@
+{
+  "package": "magpie-monkeycode",
+  "name": "MonkeyCode 与百智云",
+  "providers": [
+    "monkeycode",
+    "monkeycodeintl",
+    "baizhi"
+  ],
+  "summary": {
+    "en": "Signs in to MonkeyCode China, MonkeyCode International and BaiZhiCloud. A successful BaiZhiCloud sign-in provisions the China site in the background with the same identity — deduplicated by uid, read back after writing, and a background failure never affects the sign-in itself. BaiZhiCloud keeps only desktop import and browser sign-in; the China site accepts only the BaiZhiCloud identity; the international site keeps its own four routes. Invite codes, gateway signing and per-model daily-quota/credit labels are supported. Both MonkeyCode sites support daily check-in; BaiZhiCloud bills credits with no daily token pool. Since 2026-11-11 Basic accounts receive no daily grant: they are labelled as not issued and bill entirely from credits, while Pro and period plans are unaffected.",
+    "zh": "签入 MonkeyCode 国内站、国际站与百智云。百智云登录成功后，后台用同一身份自动开通国内站（按 uid 去重、写完回读，失败不影响登录）；百智云只保留本机导入与浏览器登录，国内站只认百智云身份，国际站独立四种入口。支持邀请码、网关签名与「每日额度 / 积分」计费标注。两站可每日签到；百智云按量扣积分，无每日 token 池。2026-11-11 起基础用户不再获赠每日额度，这类账号显示「平台未发放」并全部按积分计费，专业版 / 期间版不受影响。"
+  }
+}
