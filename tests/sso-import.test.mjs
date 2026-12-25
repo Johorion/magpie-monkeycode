@@ -338,7 +338,7 @@ test("openPage 的 error 监听是结构锁：spawn 之后必须 on(\"error\")�
   assert.match(body, /child\.on\("error"/, "没有监听器时 ENOENT 会变成 uncaught exception")
   assert.match(
     body,
-    /if \(spawnError !== undefined\) throw spawnError\n\s+await new Promise/,
+    /if \(spawnError !== undefined\) throw spawnError\r?\n\s+await new Promise/,
     "循环里要先判启动错误、再等下一次轮询（否则空等 60 秒）",
   )
   assert.match(body, /failure\.code = code/, "结构化 reject：保留系统错误码")

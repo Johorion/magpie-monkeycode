@@ -802,7 +802,7 @@ test("自动开通接线：两条成功路径都传 provision + 宿主 signal，
   // ④ 默认实现：猴码只能来自本次 resolver（含自邀跳过），不能绕回手动 store 另选。
   assert.match(source, /createInviteStore\("monkeycode"\)/, "国内站手动策略文件仍必须显式建")
   assert.match(source, /inviteResolver\(identity\)\.monkeycodeCode/, "自动开通要用 targetIdentity 对应的 resolver 猴码")
-  assert.match(source, /inviteCode,\n\s+sso: signInWithBaizhiSession/, "resolver 猴码与 SSO 一起注入 provision")
+  assert.match(source, /inviteCode,\r?\n\s+sso: signInWithBaizhiSession/, "resolver 猴码与 SSO 一起注入 provision")
   assert.doesNotMatch(source, /inviteCode: monkeycodeInvite\.read\(\)/, "自动开通不许绕过 resolver 直接读手动码")
   assert.match(source, /sso: signInWithBaizhiSession/, "SSO 由 sso-import 注入（provision 自己不起浏览器）")
 
